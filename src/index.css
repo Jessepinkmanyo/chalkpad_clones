@@ -1,0 +1,598 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#root {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #dce3ec;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 8px auto 0;
+  background: #fff;
+  min-height: 100vh;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* ── Session Bar ── */
+.session-bar {
+  background: #3a5a9a;
+  color: #fff;
+  padding: 5px 16px;
+  width: 100%;
+  font-size: 13px;
+}
+
+.session-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 1300px;
+  margin: 0 auto;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.session-label {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.session-dropdown {
+  background: #fff;
+  color: #333;
+  padding: 3px 10px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  min-width: 110px;
+}
+
+.chevron {
+  font-size: 10px;
+  color: #555;
+}
+
+.session-icon-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  cursor: pointer;
+}
+
+.s-icon {
+  font-size: 18px;
+}
+
+.s-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #e03030;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 10px;
+  min-width: 18px;
+  text-align: center;
+}
+
+.gear {
+  gap: 3px;
+}
+
+.chevron-sm {
+  font-size: 9px;
+  color: #ccc;
+}
+
+.logout-btn {
+  background: transparent;
+  color: #fff;
+  border: none;
+  padding: 4px 6px;
+  cursor: pointer;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.logout-btn:hover {
+  text-decoration: underline;
+}
+
+/* ── Header ── */
+.header {
+  background: #fff;
+  color: #333;
+  padding: 10px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #dce3ec;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  width: 130px;
+  height: auto;
+  object-fit: contain;
+  background: #fff;
+  padding: 5px;
+  border-radius: 3px;
+}
+
+/* Profile */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.profile-info {
+  font-size: 11.5px;
+  line-height: 1.65;
+  color: #333;
+}
+
+.profile-name {
+  font-weight: 700;
+  font-size: 12.5px;
+}
+
+.roll-no {
+  color: #e87722;
+  font-weight: 600;
+}
+
+.mentor-info {
+  color: #2f5f9f;
+}
+
+/* ── Secondary Bar ── */
+.secondary-bar {
+  background: #fff;
+  border-bottom: 1px solid #cdd5df;
+  padding: 6px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.calendar-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #2f5f9f;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.cal-icon { font-size: 14px; }
+
+.menu-lookup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lookup-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 12px;
+}
+
+.lookup-input {
+  border: 1px solid #bbb;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 12px;
+  width: 195px;
+  outline: none;
+}
+
+/* ── Navbar ── */
+.navbar {
+  background: #2f5f9f;
+  padding: 5px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.nav-btn {
+  background: #3a70b0;
+  color: #fff;
+  border: 1px solid #5580c0;
+  padding: 5px 11px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+  flex: 1;
+  text-align: center;
+}
+
+.nav-btn:hover {
+  background: #4a80c0;
+}
+
+/* ── Main Layout ── */
+.main {
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 0;
+  padding: 18px 16px;
+}
+
+/* ── Timeline Section ── */
+.timeline-section {
+  padding-right: 16px;
+  border-right: 1px solid #dce3ec;
+}
+
+.timeline-header {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 700;
+  font-size: 14px;
+  color: #2f5f9f;
+  margin-bottom: 14px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #e0e6ef;
+}
+
+.tl-icon {
+  font-size: 13px;
+  color: #2f5f9f;
+  border: 2px solid #2f5f9f;
+  border-radius: 3px;
+  padding: 1px 4px;
+  line-height: 1;
+}
+
+/* Date label */
+.date-label {
+  text-align: center;
+  font-weight: bold;
+  font-size: 13px;
+  color: #444;
+  margin: 30px 0 20px;
+  position: relative;
+}
+
+.date-label::before,
+.date-label::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 28%;
+  height: 1px;
+  background: #cdd5df;
+}
+.date-label::before { left: 0; }
+.date-label::after  { right: 0; }
+
+/* ── Timeline body with vertical line ── */
+.timeline-body {
+  position: relative;
+}
+
+/* The continuous vertical line — centered at label-width(65) + half-circle(18) = 83px */
+.timeline-body::before {
+  content: "";
+  position: absolute;
+  left: 83px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #cdd5df;
+  z-index: 0;
+}
+
+/* ── Card ── */
+.card {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 55px;
+  position: relative;
+}
+
+/* "Circular —" label on the left of the line */
+.card-label {
+  width: 65px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding-top: 13px;
+  align-self: flex-start;
+  font-size: 11px;
+  font-weight: 600;
+  color: #2aa198;
+  gap: 3px;
+}
+
+.connector {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.connector-dot {
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #2aa198;
+  flex-shrink: 0;
+}
+
+.arrow {
+  flex: 1;
+  display: block;
+  height: 0;
+  border-bottom: 1.5px solid #2aa198;
+}
+
+/* Node area — circle sits on the vertical line */
+.card-node {
+  width: 42px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: flex-start;
+  padding-top: 5px;
+  position: relative;
+  z-index: 1;
+}
+
+.teal-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #2aa198;
+  border: 2px solid #2aa198;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* CSS document icon inside the circle */
+.doc-icon {
+  width: 13px;
+  height: 16px;
+  background: #fff;
+  border: 2px solid #2aa198;
+  border-radius: 1px;
+  position: relative;
+}
+
+.doc-icon::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 1px;
+  right: 1px;
+  height: 2px;
+  background: #2aa198;
+  box-shadow: 0 3px 0 #2aa198, 0 6px 0 #2aa198;
+}
+
+/* Card content box */
+.card-content {
+  flex: 1;
+  padding: 4px 12px;
+  background: #fff;
+  margin-left: 8px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 12.5px;
+  color: #1a3a6a;
+  line-height: 1.4;
+}
+
+.unread {
+  background: #d9534f;
+  color: #fff;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.card-desc {
+  font-size: 11.5px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.more {
+  color: #2f5f9f;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 11.5px;
+}
+
+/* ── Get More Items ── */
+.get-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0 40px;
+}
+
+.get-more-btn {
+  background: #fff;
+  color: #333;
+  border: 1px solid #ccc;
+  padding: 7px 28px;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.get-more-btn:hover {
+  background: #f5f5f5;
+}
+
+/* ── Powered By ── */
+.powered-by {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin: 40px 0 30px;
+  font-size: 12px;
+}
+
+.powered-label {
+  color: #2f5f9f;
+  font-size: 12px;
+}
+
+.powered-logo {
+  width: 55px;
+  height: auto;
+  object-fit: contain;
+}
+
+.powered-text {
+  font-weight: 700;
+  font-size: 13px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+/* ── Sidebar ── */
+.sidebar {
+  padding-left: 14px;
+  position: sticky;
+  top: 8px;
+  align-self: flex-start;
+}
+
+.sidebar-box {
+  margin-bottom: 0;
+  border-bottom: 1px solid #d0d8e4;
+  padding: 8px 4px;
+  background: #fff;
+}
+
+.sidebar-heading {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 13px;
+  color: #1a3f6f;
+  margin-bottom: 5px;
+}
+
+.sidebar-toggle {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #2f5f9f;
+  color: #fff;
+  font-size: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.sidebar-link {
+  font-size: 12px;
+  padding: 2px 0 2px 23px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #333;
+  overflow: hidden;
+}
+
+.sidebar-link a {
+  color: #2f5f9f;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.sidebar-link a:hover {
+  text-decoration: underline;
+}
+
+.badge {
+  background: #d9534f;
+  color: #fff;
+  padding: 1px 5px;
+  border-radius: 8px;
+  font-size: 10px;
+}
+
+.count {
+  background: #2f5f9f;
+  color: #fff;
+  padding: 1px 7px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.count.red {
+  background: #d9534f;
+}
+
+/* Desktop layout used on all screen sizes — no responsive overrides */
